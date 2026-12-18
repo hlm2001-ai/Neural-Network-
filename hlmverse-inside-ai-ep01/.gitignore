@@ -1,0 +1,4 @@
+node_modules
+out/*
+!out/HLMVERSE_InsideAI_E01.mp4
+!out/cover.png

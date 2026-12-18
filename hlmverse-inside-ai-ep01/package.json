@@ -1,0 +1,31 @@
+{
+  "name": "hlmverse-inside-ai-ep01",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HLM VERSE \u2014 Inside AI, Episode 01: How Large Language Models Work (Remotion + Three.js reel)",
+  "scripts": {
+    "studio": "remotion studio",
+    "tokens": "node scripts/bake-tokens.mjs",
+    "audio": "python3 scripts/make_audio.py",
+    "still": "remotion still InsideAI01 out/still.png --gl=swangle",
+    "render": "remotion render InsideAI01 out/HLMVERSE_InsideAI_E01.mp4 --gl=swangle --codec=h264 --crf=16 --audio-codec=aac --audio-bitrate=320k",
+    "cover": "remotion still Cover out/cover.png --frame=2575 --gl=swangle"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "^4.0.550",
+    "@remotion/fonts": "^4.0.550",
+    "@remotion/media": "^4.0.550",
+    "@remotion/three": "^4.0.550",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.550",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/three": "^0.187.0",
+    "js-tiktoken": "^1.0.21",
+    "typescript": "^7.1.2"
+  }
+}
