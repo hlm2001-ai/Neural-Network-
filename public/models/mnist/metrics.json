@@ -1,0 +1,11 @@
+{
+  "dataset": "MNIST (60,000 train / 10,000 test)",
+  "architecture": "conv3x3(8)-pool-conv3x3(16)-pool-dense(64)-dropout(0.25)-softmax(10)",
+  "parameters": 52138,
+  "epochs": 6,
+  "seed": 20261218,
+  "testAccuracy": 0.9863,
+  "augmentedTestAccuracy": 0.966,
+  "note": "Measured by scripts/mnist/train.mjs. Air-drawn digits differ from MNIST; real-world accuracy on air drawing is expected to be lower than the MNIST test accuracy.",
+  "trainedAt": "2026-12-18T04:02:59.837Z"
+}

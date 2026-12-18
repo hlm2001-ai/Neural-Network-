@@ -1,0 +1,8 @@
+{
+  "name": "hlm-mnist-trainer",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible training of the HLM Neural Lab digit model (MNIST). Kept separate because tfjs-node is a heavy native dependency.",
+  "scripts": { "train": "node train.mjs" },
+  "dependencies": { "@tensorflow/tfjs-node": "4.22.0" }
+}

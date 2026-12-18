@@ -1,0 +1,10 @@
+node_modules
+dist
+scripts/mnist/node_modules
+scripts/mnist/.cache
+public/mediapipe/wasm
+public/models/hand_landmarker.task
+tests/e2e/artifacts
+*.log
+.DS_Store
+*.tsbuildinfo

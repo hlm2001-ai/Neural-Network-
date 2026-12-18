@@ -1,0 +1,40 @@
+{
+  "name": "hlm-neural-lab",
+  "private": true,
+  "version": "0.1.0",
+  "description": "HLM Neural Lab by thehlmverse: a gesture-controlled, browser-based neural network laboratory. AI Beyond Touch.",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/copy-mediapipe-wasm.mjs && vite",
+    "build": "node scripts/copy-mediapipe-wasm.mjs && tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b",
+    "test": "vitest run",
+    "test:e2e": "node tests/e2e/run.mjs",
+    "fetch:models": "node scripts/fetch-hand-model.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.3.1",
+    "@mediapipe/tasks-vision": "^1.4.0",
+    "@react-three/fiber": "^8.18.0",
+    "@tensorflow/tfjs": "^4.22.0",
+    "framer-motion": "^11.18.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.170.0",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
+    "@types/three": "^0.170.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "vitest": "^3.2.7"
+  }
+}
